@@ -1,16 +1,16 @@
 {
   "source": "Türkiye Cumhuriyet Merkez Bankası",
   "sourceUrl": "https://www.tcmb.gov.tr/kurlar/today.xml",
-  "sourceDate": "04.12.2026",
-  "updatedAt": "2026-12-04T21:28:47.472033Z",
+  "sourceDate": "07.12.2026",
+  "updatedAt": "2026-12-08T02:58:15.766038Z",
   "rates": {
     "USD": {
-      "buying": "50.8084",
-      "selling": "50.8999"
+      "buying": "50.9287",
+      "selling": "51.0205"
     },
     "EUR": {
-      "buying": "54.8849",
-      "selling": "54.9838"
+      "buying": "55.2517",
+      "selling": "55.3512"
     }
   }
 }
